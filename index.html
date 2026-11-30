@@ -124,7 +124,7 @@ h2{font:300 clamp(38px,5.4vw,72px)/1 var(--f);letter-spacing:-.06em;margin:20px 
 @media (max-width:900px){.hero .me{grid-row:auto}.portrait{max-width:220px}}
 .hero h1{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(38px,6.4vw,76px);line-height:1.05;letter-spacing:-.02em}
 .hero h1 .chip{font-weight:400;letter-spacing:-.01em;padding:0 .32em .06em}
-.top{background:#fff}.top .w{max-width:1360px}
+.top{background:#fff}.top .w{max-width:none;padding:0 clamp(18px,2.4vw,40px)}
 header.nav2{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:84px}header.nav2::after{display:none}
 .brand{font-size:22px;font-weight:500;letter-spacing:-.04em;color:#111}
 .nav2 nav{display:flex;gap:34px;font-size:17px;font-weight:500;letter-spacing:-.02em}.nav2 nav a{color:#111}.nav2 nav a:hover{opacity:.6}
@@ -137,7 +137,7 @@ header.nav2{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;h
 .avail-pill{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 8px;border-radius:999px;background:rgba(255,255,255,.8);border:1px solid #eee;color:#666;font-size:17px;font-weight:500;letter-spacing:-.02em}
 .avail-pill i{width:20px;height:20px;border-radius:50%;background:#e6f8ea;display:grid;place-items:center}.avail-pill i::after{content:"";width:10px;height:10px;border-radius:50%;background:#1fbf4a}
 .hero2 h1{grid-column:auto;grid-row:auto;font-family:var(--f);font-weight:500;font-size:clamp(34px,3.6vw,52px);line-height:1.1;letter-spacing:-.045em;color:#111;max-width:620px;margin:0}
-.h-right{grid-column:2;justify-self:end;max-width:470px;display:flex;flex-direction:column;align-items:flex-start;gap:28px;padding-bottom:6px}
+.h-right{grid-column:2;justify-self:end;max-width:440px;display:flex;flex-direction:column;align-items:flex-start;gap:28px;padding-bottom:6px}
 .hero2 .sub{grid-column:auto;grid-row:auto;color:#222;font-size:18px;line-height:1.55;font-weight:500;max-width:none}
 @media (max-width:900px){.hero.hero2{display:flex;flex-direction:column;align-items:stretch;min-height:0;padding:12px 0 40px;gap:28px}.hero2 .portrait{position:relative;left:auto;transform:none;align-self:center;width:min(380px,90%)}.h-right{justify-self:auto;max-width:none}.nav2 nav{gap:20px;font-size:15px}}
 @media (max-width:600px){header.nav2{grid-template-columns:1fr auto}.nav2 nav{display:none}.brand{font-size:19px}.btn-dark{padding:11px 20px;font-size:15px;border-radius:14px}}
