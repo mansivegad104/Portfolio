@@ -148,7 +148,7 @@ footer{padding:72px 0;color:var(--muted);font-size:.9rem}
 </dl>
 
 <div class="psr">
-<div><h3>Problem</h3><p class="sub">No safe way to see a flow run</p>
+<div><h3>Problem</h3><p class="sub">Mistakes ran on their own too</p>
 <p>Flows run automatically on a schedule. Builders needed to know a flow worked before it went live, and when it didn’t, which block failed and why.</p></div>
 <div><h3>Solution</h3><p class="sub">A rehearsal, not a live run</p>
 <p>A Test button opens a read-only test environment. It runs the flow on up to 10 real unread emails, gives a pass or fail log for each, and points the canvas at the block that failed.</p></div>
@@ -166,8 +166,8 @@ footer{padding:72px 0;color:var(--muted);font-size:.9rem}
 
 <section><div class="wrap"><span class="eyebrow prob-head">Problem</span>
 <div class="prob-grid"><div class="stack">
-<h2>A flow had to <span class="hl">prove itself</span> before it ran <span class="hl">on its own</span></h2>
-<p>A published flow triggers on a schedule and acts on real email. If a block is misconfigured, or an account’s token has expired, the first sign is a failed run on a real customer message.</p>
+<h2>A flow runs <span class="hl">on its own</span>, so <span class="hl">its mistakes</span> run on their own too</h2>
+<p>Nobody should learn a flow is broken from a customer’s email. A published flow triggers on a schedule and acts on real email, so a misconfigured block or an expired token first shows up as a failed run on a real customer message.</p>
 <p>Builders needed a controlled way to run the flow by hand, on real input, and see the result block by block. That meant a test mode, and it also meant clear answers when something failed: which email, which block, what the API said.</p>
 <p>Testing also had to avoid its own risks. A test must never collide with the live scheduler, or touch a flow someone else is editing.</p></div>
 <aside class="callout"><div class="callout-part"><h3 class="sub-h">Why solve it now</h3><ul class="clean">
